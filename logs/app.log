@@ -1,0 +1,19 @@
+{"level":"info","message":"Server started","port":3000,"timestamp":"2026-01-16T18:13:21.325Z"}
+{"level":"info","message":"Connected to the SQLite database","timestamp":"2026-01-16T18:13:21.331Z"}
+{"level":"info","message":"Users table is ready.","timestamp":"2026-01-16T18:13:21.339Z"}
+{"duration":"14ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:13:32.940Z","url":"/"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":200,"timestamp":"2026-01-16T18:13:38.201Z","url":"/search"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":200,"timestamp":"2026-01-16T18:13:43.531Z","url":"/search"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":200,"timestamp":"2026-01-16T18:13:48.253Z","url":"/search"}
+{"level":"info","message":"Server started","port":3000,"timestamp":"2026-01-16T18:14:04.447Z"}
+{"level":"info","message":"Connected to the SQLite database","timestamp":"2026-01-16T18:14:04.453Z"}
+{"level":"info","message":"Users table is ready.","timestamp":"2026-01-16T18:14:04.455Z"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:14:07.792Z","url":"/"}
+{"duration":"6ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:14:08.715Z","url":"/register"}
+{"duration":"3ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":404,"timestamp":"2026-01-16T18:14:08.739Z","url":"/form-validation.js"}
+{"body":{"confirmPassword":"test","displayName":"corhana","email":"corhana@outlook.com","firstName":"Ionuț-Alexandru","lastName":"Corhană","password":"test","username":"corhana","websiteUrl":"httos://corhana.com"},"file":"1768587261068.png","ip":"::1","level":"info","message":"Received registration data","method":"POST","timestamp":"2026-01-16T18:14:21.089Z","url":"/register"}
+{"ip":"::1","level":"info","message":"User registered successfully","method":"POST","timestamp":"2026-01-16T18:14:21.103Z","url":"/register","userId":1,"username":"corhana"}
+{"duration":"45ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":201,"timestamp":"2026-01-16T18:14:21.107Z","url":"/register"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:14:24.563Z","url":"/"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":200,"timestamp":"2026-01-16T18:14:27.711Z","url":"/search"}
+{"duration":"3ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":200,"timestamp":"2026-01-16T18:14:35.876Z","url":"/search"}

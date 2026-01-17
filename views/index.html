@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#161616] min-h-screen">
+    
+    <div class="max-w-screen-lg mx-auto bg-[#393939] flex flex-col p-8 ">
+        <h2 class="text-white font-black text-5xl">Register</h2>
+        <form id="registrationForm" action="/register" method="POST" enctype="multipart/form-data">
+            <div class="mb-6">
+                <label class="text-white" for="username">Username:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="text" id="username" name="username" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="email">Email:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="email" id="email" name="email" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="password">Password:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="password" id="password" name="password" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="confirmPassword">Confirm Password:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="password" id="confirmPassword" name="confirmPassword" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="firstName">First Name:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="text" id="firstName" name="firstName" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="lastName">Last Name:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="text" id="lastName" name="lastName" required>
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="displayName">Display Name:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="text" id="displayName" name="displayName" required>
+            </div>
+            
+            <div class="mb-6">
+                <label class="text-white" for="websiteUrl">Website URL:</label>
+                <br>
+                <input class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" type="url" id="websiteUrl" name="websiteUrl">
+            </div>
+
+            <div class="mb-6">
+                <label class="text-white" for="profilePic">Profile Picture:</label>
+                <br>
+                <input class="block w-full text-sm text-gray-900 border border-gray-300 rounded-lg cursor-pointer bg-gray-50 dark:text-gray-400 focus:outline-none dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400" type="file" id="profilePic" name="profilePic" accept="image/*">
+            </div>
+            
+            <button type="submit" class="focus:outline-none text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">Green</button>
+        </form>
+    </div>
+
+    <script src="/form-validation.js"></script>
+</body>
+</html>
